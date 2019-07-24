@@ -2,6 +2,9 @@
 WJSは外部のサプライヤ様に公開しているAPIの説明。
 
 
-# 仕様
+# 通信プロトコル
+HTTPS
 
-## 連携
+# ホスト
+* 検証環境：https://ｓｔｇ.wjs.inagora.com
+* 本番環境：https://wjs.inagora.com
