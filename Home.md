@@ -8,3 +8,12 @@ HTTPS
 # ホスト
 * 検証環境：https://stg.wjs.inagora.com
 * 本番環境：https://wjs.inagora.com
+
+# APIサービスのご利用について
+1. API利用開始手順
+
+本APIは、リクエスト時に認証情報として、APIキーを送付する必要があります。
+
+2. APIキーを取得する
+
+弊社側発行してご連絡いたします。
