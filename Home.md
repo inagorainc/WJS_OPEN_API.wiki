@@ -36,5 +36,11 @@ Content-Type: application/json
 Authorization: WJS-OPEN-API d1e82a89a164cbad0dd873204f97641f4a65433c
 ```
 
-### API の メインURL
+# API の メインURL
 APIのメインURLは https://openapi.inagora.com/ になります。
+
+# リクエスト形式
+POST形式
+
+# レスポンス形式
+リクエスト形式と同様にレスポンス形式もJSONとなっています。
