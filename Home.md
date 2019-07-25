@@ -31,3 +31,7 @@ APIを利用するには、HTTPヘッダリクエストにAPIキーを指定し�
 APIキーが「d1e82a89a164cbad0dd873204f97641f4a65433c」だった場合のリクエスト設定例を下記に記します。
 
 * HTTPリクエストヘッダ
+```
+Content-Type: application/json
+Authorization: WJS-OPEN-API d1e82a89a164cbad0dd873204f97641f4a65433c
+```
