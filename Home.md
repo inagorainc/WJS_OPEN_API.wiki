@@ -45,3 +45,6 @@ POST
 # レスポンス形式
 リクエスト形式と同様にレスポンス形式もJSONとなっています。
 Content-typeは```application/json; charset=UTF-8```となります。
+
+# 仕様
+## Inagora側はAPIを提供する
