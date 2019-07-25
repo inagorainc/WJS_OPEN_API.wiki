@@ -44,4 +44,4 @@ POST
 
 # レスポンス形式
 リクエスト形式と同様にレスポンス形式もJSONとなっています。
-Content-typeは「application/json; charset=UTF-8」となります。
+Content-typeは```application/json; charset=UTF-8```となります。
