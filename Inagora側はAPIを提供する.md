@@ -1,0 +1,1 @@
+![](supplier2inagora.png)
