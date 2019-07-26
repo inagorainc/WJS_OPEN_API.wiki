@@ -1,1 +1,1 @@
-![](supplier2inagora.png)
+![](https://github.com/inagorainc/WJS_OPEN_API/wiki/supplier2inagora.png)
