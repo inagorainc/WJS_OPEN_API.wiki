@@ -37,7 +37,7 @@ Authorization: WJS-OPEN-API d1e82a89a164cbad0dd873204f97641f4a65433c
 ```
 
 # API の メインURL
-APIのメインURLは https://openapi.inagora.com/ になります。
+APIのメインURLは https://openapi.inagora.com になります。
 
 # リクエストメソッド
 POST
@@ -47,4 +47,4 @@ POST
 Content-typeは```application/json; charset=UTF-8```となります。
 
 # 仕様
-## Inagora側はAPIを提供する
+## [Inagora側はAPIを提供する](https://github.com/inagorainc/WJS_OPEN_API/wiki/Inagora%E5%81%B4%E3%81%AFAPI%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B)
