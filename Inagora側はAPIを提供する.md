@@ -41,3 +41,24 @@ POST
   "data": {}
 }
 ```
+
+## 出荷回答API
+出荷情報を通知。
+									
+### URL
+/openapi/ship_order
+### メソッド
+POST
+### リクエストパラメータ
+| Name 	| Required 	| Description 	|
+|--------------	|------------	|--------------------------------------------------------------------------	|
+| start_date 	| オプション 	| 受注日_from,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
+| end_date 	| オプション 	| 受注日_to，"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
+| order_status 	| 必須 	| １：新規受付；２：発送待ち；３：入荷待ち；４：入荷済み；５：キャンセル； 	|### レスポンス
+```json
+{
+  "error_code": 0,
+  "error_message": "SUCCESS",
+  "data": {}
+}
+```
