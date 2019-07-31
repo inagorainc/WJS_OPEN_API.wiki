@@ -34,6 +34,8 @@ POST
 | start_date 	| オプション 	| 受注日_from,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
 | end_date 	| オプション 	| 受注日_to，"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
 | order_status 	| 必須 	| １：新規受付；２：発送待ち；３：入荷待ち；４：入荷済み；５：キャンセル； 	|### レスポンス
+
+### レスポンス
 ```json
 {
   "error_code": 0,
@@ -59,6 +61,7 @@ POST
 |  	| jancode 	| 商品ジャンコード 	|
 |  	| quantity 	| 納品数 	|
 
+### レスポンス
 ```json
 {
   "error_code": 0,
