@@ -23,14 +23,15 @@ POST
 ## 受注情報一括取得API
 リクエストで条件を受け、該当する受注情報および受注明細情報を一括取得する。											
 ### URL
-/openapi/stock
+/openapi/search_order
 ### メソッド
 POST
 ### リクエストパラメータ
 | Name 	| Required 	| Description 	|
-|----------	|----------	|------------------------------------	|
-| jancode 	| 必須 	| 商品のジャンコード 	|
-| quantity 	| 必須 	| 在庫数　（負数を含まない、整数値） 	|
+|--------------	|------------	|--------------------------------------------------------	|
+| start_date 	| オプション 	| 受注日_from,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
+| end_date 	| オプション 	| 受注日_to，"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
+| order_status 	| 必須 	| 1:新規受付;2:取得済み；3：入荷済み；４：キャンセル； 	|
 ### レスポンス
 ```json
 {
