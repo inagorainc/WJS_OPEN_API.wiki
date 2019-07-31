@@ -55,9 +55,11 @@ POST
 | order_id 	| 必須 	| オーダID 	|
 | express_no 	| オプション 	| 追跡番号 	|
 | delivery_date 	| 必須 	| 納品日,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
-| data 	| 必須 	| JSON式。 	|
+| data 	| 必須 	| JSON配列	|
 |  	| jancode 	| 商品ジャンコード 	|
-|  	| quantity 	| 納品数 	|```json
+|  	| quantity 	| 納品数 	|
+
+```json
 {
   "error_code": 0,
   "error_message": "SUCCESS",
