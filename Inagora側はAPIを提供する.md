@@ -51,11 +51,13 @@ POST
 POST
 ### リクエストパラメータ
 | Name 	| Required 	| Description 	|
-|--------------	|------------	|--------------------------------------------------------------------------	|
-| start_date 	| オプション 	| 受注日_from,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
-| end_date 	| オプション 	| 受注日_to，"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
-| order_status 	| 必須 	| １：新規受付；２：発送待ち；３：入荷待ち；４：入荷済み；５：キャンセル； 	|### レスポンス
-```json
+|---------------	|------------	|---------------------------------------------------	|
+| order_id 	| 必須 	| オーダID 	|
+| express_no 	| オプション 	| 追跡番号 	|
+| delivery_date 	| 必須 	| 納品日,"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
+| data 	| 必須 	| JSON式。 	|
+|  	| jancode 	| 商品ジャンコード 	|
+|  	| quantity 	| 納品数 	|```json
 {
   "error_code": 0,
   "error_message": "SUCCESS",
