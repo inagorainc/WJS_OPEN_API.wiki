@@ -44,7 +44,8 @@ POST
 Content-typeは```application/json; charset=UTF-8```となります。
 
 
-# 共通エラーコード一覧
+# エラーコード
+## [一覧](https://github.com/inagorainc/WJS_OPEN_API/wiki/%E3%82%A8%E3%83%A9%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7)
 
 
 # 仕様
