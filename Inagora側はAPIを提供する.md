@@ -39,13 +39,17 @@ POST
 | end_date 	| オプション 	| 受注日_to，"YYYY/MM/DD" or,"YYYY-MM-DD" or "YYYYMMDD" 	|
 | order_status 	| 必須 	| １：新規受付；２：発送待ち；３：入荷待ち；４：入荷済み；５：キャンセル； 	|### レスポンス
 
-### レスポンス（TBD）
+### レスポンス
 ```json
+正常時
 {
   "error_code": 0,
   "error_message": "",
   "data": {}
 }
+
+異常時
+エラーコード一覧を参考
 ```
 
 ## 出荷回答API
@@ -55,7 +59,7 @@ POST
 /openapi/ship_order
 ### メソッド
 POST
-### リクエストパラメータ（TBD）
+### リクエストパラメータ
 | Name 	| Required 	| Description 	|
 |---------------	|------------	|---------------------------------------------------	|
 | order_id 	| 必須 	| オーダID 	|
@@ -67,9 +71,13 @@ POST
 
 ### レスポンス
 ```json
+正常時
 {
   "error_code": 0,
   "error_message": "",
   "data": {}
 }
+
+異常時
+エラーコード一覧を参考
 ```
