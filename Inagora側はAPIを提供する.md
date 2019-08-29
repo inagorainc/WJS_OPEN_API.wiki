@@ -3,7 +3,7 @@
 ## 在庫更新API
 商品の在庫に変動があった場合に叩いていただくAPI。
 ### URL
-/openapi/stock
+/openapi/v1/stock
 ### メソッド
 POST
 ### リクエストパラメータ
@@ -29,7 +29,7 @@ POST
 ### オーダステータス変更フロー
 ![](order-status-flow.png)										
 ### URL
-/openapi/search_order
+/openapi/v1/search_order
 ### メソッド
 POST
 ### リクエストパラメータ
@@ -83,7 +83,7 @@ POST
 出荷情報を通知。
 									
 ### URL
-/openapi/ship_order
+/openapi/v1/ship_order
 ### メソッド
 POST
 ### リクエストパラメータ
