@@ -52,11 +52,13 @@ POST
       "products": [
         {
           "jancode": "001",//String,Jancode
-          "quantity": 10//Int,発注数
+          "quantity": 10,//Int,発注数
+          "price": 500//Int,単価
         },
         {
           "jancode": "002",
-          "quantity": 20
+          "quantity": 20,
+          "price": 500
         }
       ]
     },
@@ -66,11 +68,13 @@ POST
       "products": [
         {
           "jancode": "003",
-          "quantity": 30
+          "quantity": 30,
+          "price": 500
         },
         {
           "jancode": "004",
-          "quantity": 40
+          "quantity": 40,
+          "price": 500
         }
       ]
     }
