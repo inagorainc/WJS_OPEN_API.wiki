@@ -64,7 +64,7 @@ POST
     },
     {
       "order_code": "10002",
-      "ordered_at": "2019-01-01 12:13:1５",//String,受発日時
+      "ordered_at": "2019-01-01 12:13:1５",
       "products": [
         {
           "jancode": "003",
