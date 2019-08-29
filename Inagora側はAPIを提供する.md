@@ -15,8 +15,8 @@ POST
 ```json
 正常時
 {
-  "error_code": 0,
-  "error_message": "",
+  "status_code": 2000,
+  "message": "",
   "data": {}
 }
 
@@ -43,8 +43,8 @@ POST
 ```json
 正常時
 {
-  "error_code": 0,
-  "error_message": "",
+  "status_code": 2000,
+  "message": "",
   "data": [
     {
       "order_code": "10001",//String,オーダコード
@@ -100,8 +100,8 @@ POST
 ```json
 正常時
 {
-  "error_code": 0,
-  "error_message": "",
+  "status_code": 2000,
+  "message": "",
   "data": {}
 }
 
