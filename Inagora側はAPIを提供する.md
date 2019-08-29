@@ -45,7 +45,34 @@ POST
 {
   "error_code": 0,
   "error_message": "",
-  "data": {}
+  "data": [
+    {
+      "order_code": "10001",//String,オーダコード
+      "products": [
+        {
+          "jancode": "001",//String,Jancode
+          "quantity": 10//Int,発注数
+        },
+        {
+          "jancode": "002",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "order_code": "10002",
+      "products": [
+        {
+          "jancode": "003",
+          "quantity": 30
+        },
+        {
+          "jancode": "004",
+          "quantity": 40
+        }
+      ]
+    }
+  ]
 }
 
 異常時
