@@ -15,7 +15,7 @@ POST
 ```json
 {
   "error_code": 0,
-  "error_message": "SUCCESS",
+  "error_message": "",
   "data": {}
 }
 ```
@@ -39,7 +39,7 @@ POST
 ```json
 {
   "error_code": 0,
-  "error_message": "SUCCESS",
+  "error_message": "",
   "data": {}
 }
 ```
@@ -65,7 +65,7 @@ POST
 ```json
 {
   "error_code": 0,
-  "error_message": "SUCCESS",
+  "error_message": "",
   "data": {}
 }
 ```
