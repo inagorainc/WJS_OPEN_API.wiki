@@ -6,8 +6,8 @@ WJSは外部のサプライヤ様に公開しているAPIの説明。
 HTTPS
 
 # ホスト
-* 検証環境：https://stg.wjs.inagora.com
-* 本番環境：https://wjs.inagora.com
+* 検証環境：https://stg.api.inagora.com
+* 本番環境：https://api.inagora.com
 
 # APIサービスのご利用について
 ## API利用開始手順
