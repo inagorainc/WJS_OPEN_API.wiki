@@ -48,6 +48,7 @@ POST
   "data": [
     {
       "order_code": "10001",//String,オーダコード
+      "ordered_at": "2019-01-01 12:13:14",//String,受発日時
       "products": [
         {
           "jancode": "001",//String,Jancode
@@ -61,6 +62,7 @@ POST
     },
     {
       "order_code": "10002",
+      "ordered_at": "2019-01-01 12:13:1５",//String,受発日時
       "products": [
         {
           "jancode": "003",
