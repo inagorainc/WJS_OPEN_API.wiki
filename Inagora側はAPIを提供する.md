@@ -114,3 +114,205 @@ POST
 異常時
 エラーコード一覧を参考
 ```
+
+## 商品登録API
+商品を登録するためのAPI。
+
+### URL
+/openapi/v1/product
+
+------
+
+### メソッド
+POST
+
+### リクエストパラメータ
+
+| Name        | Type       | Description | Required |
+| ----------- | ---------- | ----------- | -------- |
+| name | string | 商品名            | Yes       |
+| category | string | 分类          |       |
+| maker_name | string | メーカー          |   Yes     |
+| brand_name | string | ブランド           |        |
+| name_cn | string | 商品中文名           |       |
+| name_en | string | 商品英文名          |       |
+| jancode| string | JANコード|Yes | 
+| sku_code| string |SKUコード|Yes|
+| url | string | 商品URL          |       |
+| unit_prcie | int | 概算見積原価[円]|       |
+| sticker_price | int | メーカー希望小売価格(税抜)[円]|       |
+| catchphrase | string | キャッチコピー          |       |
+| related_products | string | 関連商品          |       |
+| description| string |  商品説明文| | 
+| recommended_users| string |  こんな方にオススメ| | 
+| origin_country| string |  原産国 | | 
+| origin_place| string |  原産地(都道府県)| | 
+| component| text |  成分、原材料| | 
+| effect| text |  機能・効果| | 
+| attention| text |  注意事項| | 
+| sales_points| text |  セールスポイント| | 
+| instructions| text |  使い方| | 
+| tags| text |  検索キーワード| | 
+| other_description| text |  販売実績・特殊機能・技術・表彰| | 
+| food_flag| int |  食品| | 
+| cosmetics_flag| int |  化粧品| | 
+| temperature_strict_flag| int |  高温厳禁| | 
+| medicine_classification| int |  医薬品分類 1: 第1類医薬品/2: 第2類医薬品/3: 第3類医薬品/4: 要指導医薬品| | 
+| liquid_flag| int |  液体| | 
+| special_controlled_medical_equipment_flag| int |  高度管理医療機器| | 
+| flammables_flag| int |  火気厳禁| | 
+| temperature_control_flag| int |  温度管理商品| | 
+| meat_flag| int |  肉類| | 
+| combustible_flag| int |  可燃性| | 
+| hazardous_flag| int |  危険品| | 
+| un_code| string |  UN危険品番号| | 
+| packing_group| int |  パッキンググループ 1: PGⅠ/2: PGⅡ/3: PGⅢ| | 
+| release_date| date |  メーカー発売日| | 
+| information_open_date| date |  メーカー情報解禁日| | 
+| expiration_days| int |  消費期限日数| | 
+| expiration_days_after_open| int |  開封後消費期限日数| | 
+| capacity| string |  内容量| | 
+| capacity_unit| string |  内容量単位| | 
+| unit_size| float |  単品_サイズ[cm]| | 
+| unit_gross_weight| int |  単品_総重量[g]| | 
+| unit_net_weight| int |  単品_正味重量[g]| | 
+| unit_width| float |  単品_縦[cm]| | 
+| unit_length| float |  単品_横[cm]| | 
+| unit_height| float |  単品_高[cm]| | 
+| case_gtin| string |  ケース_GTIN| | 
+| case_in_count| int |  ケース_入り数| | 
+| case_gross_weight| float |  ケース_総重量[kg]| | 
+| case_net_weight| float |  ケース_正味重量[kg]| | 
+| case_size| float |  ケース_サイズ[cm]| | 
+| case_width| float |  ケース_縦[cm]| | 
+| case_length| float |  ケース_横[cm]| | 
+| case_height| float |  ケース_高[cm]| | 
+| non_open_flag| string |  開封厳禁| | 
+| suitable_skin| string | 適合する肌タイプ| | 
+| suitable_hair| string | 適合する髪質| | 
+| suitable_age| string | 適用月齢・年齢| | 
+| taste| string|  味| |
+| scent| string|  香り| |
+| texture| string|  テクスチャー| |
+| dosage| string|  用量| |
+| color| string|  カラー| |
+| color_no| string|  色番号| |
+| age_size| string|  月齢サイズ| |
+| washing_method| string|  洗濯・手入れ方法| |
+| target_model| string|  対応端末| |
+| body_size| string|  本体サイズ| |
+| spec| string|  サイズ| |
+| voltage_battery| int|  使用可能電圧、電池| |
+| alcohol_flag| int|  アルコールを含む| |
+| pregnancy_avaliable_flag| int|  妊娠中使用可| |
+| non_fried_flag| int|  非揚げ物| |
+| remote_images| Array | 画像urlのarray | | 
+| price              | Int    |                                                        | Yes                                       |
+| retail_price       | Int    |  希望小売価格                                      | Yes                                          |
+| tax_rate           | String | 消費税率: 0.1 or 0.08            | Yes                                                   |
+| start_at           | String | 適用開始時間                                           |                                                    |
+| end_at             | String | 適用終了時間                                           |                                                    |
+| lot                | Int    | 発注数量単位(LOT)                                      |   |
+| min_order_quantity | Int    | 最低発注数                                             |  |
+| leadtime           | Int    | 出荷日数                                           | Yes                                          |
+| case_in_count      | Int    | ケース入数                                             |   |
+| order_way          | Int    | 調達方式(1\|都度受発注 2\|預託)                        | Yes                                                   |
+
+**Request**
+
+```
+{
+  "name": "test",
+  "name_cn": "test",
+  "jancode": "0010908282194",
+  "spu_code": "",
+  "category_id": 1,
+  "brand_id": 1001,
+  "name": "",
+  "name_cn": "",
+  "name_en": "",
+  "url": "",
+  "unit_price": 100,
+  "sticker_price": 100,
+  "catchphrase": "",
+  "related_products": "",
+  "description": "",
+  "recommended_users": "",
+  "origin_country": "",
+  "origin_place": "",
+  "component": "",
+  "effect": "",
+  "attention": "",
+  "sales_points": "",
+  "instructions": "",
+  "tags": "",
+  "other_description": "",
+  "capacity": "",
+  "capacity_unit": "",
+  "release_date": "",
+  "information_open_date": "",
+  "expiration_days": 300,
+  "expiration_days_after_open": "",
+  "food_flag": 0,
+  "cosmetics_flag": 0,
+  "temperature_strict_flag": 0,
+  "medicine_classification": 0,
+  "liquid_flag": 0,
+  "special_controlled_medical_equipment_flag": 0,
+  "flammables_flag": 0,
+  "temperature_control_flag": 0,
+  "meat_flag": 0,
+  "combustible_flag": 0,
+  "hazardous_flag": 0,
+  "non_open_flag": 0,
+  "un_code": "",
+  "packing_group": "",
+  "unit_gross_weight": 0,
+  "unit_net_weight": 0,
+  "unit_width": 0,
+  "unit_length": 0,
+  "unit_height": 0,
+  "case_jancode": "",
+  "case_gtin": "",
+  "case_in_count": 0,
+  "case_gross_weight": 0,
+  "case_net_weight": 0,
+  "case_width": 0,
+  "case_length": 0,
+  "case_height": 0,
+  "remote_images": [
+  	"https://placebeard.it/300x300",
+  	"https://placebeard.it/400x400"
+  ],
+  "price": 100,
+  "retail_price": 100,
+  "ratio": "23.5",
+  "tax_rate": "0.08",
+  "start_at": "2019/10/01",
+  "end_at": "2019/12/01",
+  "lot": 10,
+  "min_order_quantity": 10,
+  "leadtime": 20,
+  "case_in_count": 12,
+  "order_way": 1
+}
+```
+
+
+
+**Responses**
+
+```
+{
+    "status_code": 2000,
+    "message": "商品登録が成功しました。"
+}
+```
+
+```
+{
+    "status_code": 4004,
+    "message": "商品を登録するための情報が足りません。",
+    "data": {}
+}
+```
