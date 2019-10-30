@@ -311,8 +311,8 @@ POST
 
 ```
 {
-    "status_code": 4004,
-    "message": "商品を登録するための情報が足りません。",
+    "status_code": 4000,
+    "message": "商品登録が失敗しました。",
     "data": {}
 }
 ```
