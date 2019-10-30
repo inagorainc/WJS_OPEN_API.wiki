@@ -136,7 +136,7 @@ POST
 | brand_name | string | ブランド           |        |
 | name_cn | string | 商品中文名           |       |
 | name_en | string | 商品英文名          |       |
-| jancode| string | JANコード|Yes | 
+| jancode| string | JANコード（存在していない場合、商品を新規登録。存在している場合、商品情報を更新）|Yes | 
 | sku_code| string |SKUコード|Yes|
 | url | string | 商品URL          |       |
 | unit_prcie | int | 概算見積原価[円]|  Yes     |
