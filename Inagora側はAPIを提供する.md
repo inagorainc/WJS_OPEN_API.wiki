@@ -131,7 +131,7 @@ POST
 | Name        | Type       | Description | Required |
 | ----------- | ---------- | ----------- | -------- |
 | name | string | 商品名            | Yes       |
-| category | string | 分类          |       |
+| category | string | 分类          | yes      |
 | maker_name | string | メーカー          |   Yes     |
 | brand_name | string | ブランド           |        |
 | name_cn | string | 商品中文名           |       |
@@ -145,8 +145,8 @@ POST
 | related_products | string | 関連商品          |       |
 | description| string |  商品説明文| Yes | 
 | recommended_users| string |  こんな方にオススメ| | 
-| origin_country| string |  原産国 | | 
-| origin_place| string |  原産地(都道府県)| | 
+| origin_country| string |  原産国 | Yes| 
+| origin_place| string |  原産地(都道府県)| Yes| 
 | component| text |  成分、原材料| | 
 | effect| text |  機能・効果| | 
 | attention| text |  注意事項| | 
