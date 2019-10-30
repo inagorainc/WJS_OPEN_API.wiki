@@ -158,7 +158,7 @@ POST
 | cosmetics_flag| bool|  化粧品 0:否 1:是|yes| 
 | temperature_strict_flag| bool |  高温厳禁 0:否 1:是|yes| 
 | medicine_classification| int |  医薬品分類 1: 第1類医薬品/2: 第2類医薬品/3: 第3類医薬品/4: 要指導医薬品| | 
-| liquid_flag| bool |  液体|0:否 1:是| 
+| liquid_flag| bool |  液体 0:否 1:是|yes| 
 | special_controlled_medical_equipment_flag| bool |  高度管理医療機器 0:否 1:是|yes| 
 | flammables_flag| bool |  火気厳禁 0:否 1:是|yes| 
 | temperature_control_flag| bool |  温度管理商品 0:否 1:是|yes| 
