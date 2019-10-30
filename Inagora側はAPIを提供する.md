@@ -139,11 +139,11 @@ POST
 | jancode| string | JANコード|Yes | 
 | sku_code| string |SKUコード|Yes|
 | url | string | 商品URL          |       |
-| unit_prcie | int | 概算見積原価[円]|       |
-| sticker_price | int | メーカー希望小売価格(税抜)[円]|       |
+| unit_prcie | int | 概算見積原価[円]|  Yes     |
+| sticker_price | int | メーカー希望小売価格(税抜)[円]|  Yes     |
 | catchphrase | string | キャッチコピー          |       |
 | related_products | string | 関連商品          |       |
-| description| string |  商品説明文| | 
+| description| string |  商品説明文| Yes | 
 | recommended_users| string |  こんな方にオススメ| | 
 | origin_country| string |  原産国 | | 
 | origin_place| string |  原産地(都道府県)| | 
@@ -154,17 +154,17 @@ POST
 | instructions| text |  使い方| | 
 | tags| text |  検索キーワード| | 
 | other_description| text |  販売実績・特殊機能・技術・表彰| | 
-| food_flag| int |  食品| | 
-| cosmetics_flag| int |  化粧品| | 
-| temperature_strict_flag| int |  高温厳禁| | 
+| food_flag| bool |  食品 0:否 1:是|yes|
+| cosmetics_flag| bool|  化粧品 0:否 1:是|yes| 
+| temperature_strict_flag| bool |  高温厳禁 0:否 1:是|yes| 
 | medicine_classification| int |  医薬品分類 1: 第1類医薬品/2: 第2類医薬品/3: 第3類医薬品/4: 要指導医薬品| | 
-| liquid_flag| int |  液体| | 
-| special_controlled_medical_equipment_flag| int |  高度管理医療機器| | 
-| flammables_flag| int |  火気厳禁| | 
-| temperature_control_flag| int |  温度管理商品| | 
-| meat_flag| int |  肉類| | 
-| combustible_flag| int |  可燃性| | 
-| hazardous_flag| int |  危険品| | 
+| liquid_flag| bool |  液体|0:否 1:是| 
+| special_controlled_medical_equipment_flag| bool |  高度管理医療機器 0:否 1:是|yes| 
+| flammables_flag| bool |  火気厳禁 0:否 1:是|yes| 
+| temperature_control_flag| bool |  温度管理商品 0:否 1:是|yes| 
+| meat_flag| bool |  肉類 0:否 1:是|yes|
+| combustible_flag| bool |  可燃性 0:否 1:是|yes| 
+| hazardous_flag| bool |  危険品 0:否 1:是|yes|
 | un_code| string |  UN危険品番号| | 
 | packing_group| int |  パッキンググループ 1: PGⅠ/2: PGⅡ/3: PGⅢ| | 
 | release_date| date |  メーカー発売日| | 
@@ -216,7 +216,7 @@ POST
 | min_order_quantity | Int    | 最低発注数                                             |  |
 | leadtime           | Int    | 出荷日数                                           | Yes                                          |
 | case_in_count      | Int    | ケース入数                                             |   |
-| order_way          | Int    | 調達方式(1\|都度受発注 2\|預託)                        | Yes                                                   |
+| order_way          | Int    | 調達方式(1\|都度受発注 2\|預託 3\|通常仕入れ)                        | Yes                                                   |
 
 **Request**
 
