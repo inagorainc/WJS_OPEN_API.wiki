@@ -203,15 +203,15 @@ POST
 | body_size| string|  本体サイズ| |
 | spec| string|  サイズ| |
 | voltage_battery| int|  使用可能電圧、電池| |
-| alcohol_flag| int|  アルコールを含む| |
-| pregnancy_avaliable_flag| int|  妊娠中使用可| |
-| non_fried_flag| int|  非揚げ物| |
+| alcohol_flag| bool|  アルコールを含む 0:否 1:是|yes|
+| pregnancy_avaliable_flag| bool|  妊娠中使用可 0:否 1:是|yes|
+| non_fried_flag| bool|  非揚げ物 0:否 1:是|yes |
 | remote_images| Array | 画像urlのarray | | 
 | price              | Int    |                                                        | Yes                                       |
 | retail_price       | Int    |  希望小売価格                                      | Yes                                          |
 | tax_rate           | String | 消費税率: 0.1 or 0.08            | Yes                                                   |
-| start_at           | String | 適用開始時間                                           |                                                    |
-| end_at             | String | 適用終了時間                                           |                                                    |
+| start_at           | String | 適用開始日付 YYYY/MM/DD                                |                                                    |
+| end_at             | String | 適用終了日付 YYYY/MM/DD                                |                                                    |
 | lot                | Int    | 発注数量単位(LOT)                                      |   |
 | min_order_quantity | Int    | 最低発注数                                             |  |
 | leadtime           | Int    | 出荷日数                                           | Yes                                          |
