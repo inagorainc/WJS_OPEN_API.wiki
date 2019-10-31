@@ -134,9 +134,10 @@ POST
 | category | string | 分类          | yes      |
 | maker_name | string | メーカー          |   Yes     |
 | brand_name | string | ブランド           |        |
-| name_cn | string | 商品中文名           |       |
-| name_en | string | 商品英文名          |       |
+| name_cn | string | 商品中国語名           |       |
+| name_en | string | 商品英語名          |       |
 | jancode| string | JANコード（存在していない場合、商品を新規登録。存在している場合、商品情報を更新）|Yes | 
+| spu_code| string |SPUコード|Yes|
 | sku_code| string |SKUコード|Yes|
 | url | string | 商品URL          |       |
 | unit_prcie | int | 概算見積原価[円]|  Yes     |
@@ -207,8 +208,8 @@ POST
 | pregnancy_avaliable_flag| bool|  妊娠中使用可 0:否 1:是|yes|
 | non_fried_flag| bool|  非揚げ物 0:否 1:是|yes |
 | remote_images| Array | 画像urlのarray | | 
-| price              | Int    |                                                        | Yes                                       |
-| retail_price       | Int    |  希望小売価格                                      | Yes                                          |
+| price              | Int    |   仕入単価                                                     | Yes                                       |
+| retail_price       | Int    |  販売価格                                      | Yes                                          |
 | tax_rate           | String | 消費税率: 0.1 or 0.08            | Yes                                                   |
 | start_at           | String | 適用開始日付 YYYY/MM/DD                                |                                                    |
 | end_at             | String | 適用終了日付 YYYY/MM/DD                                |                                                    |
