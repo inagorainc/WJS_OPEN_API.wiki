@@ -131,7 +131,7 @@ POST
 | Name        | Type       | Description | Required |
 | ----------- | ---------- | ----------- | -------- |
 | name | string | 商品名            | Yes       |
-| category | string | 分类          | yes      |
+| category | string | カテゴリー          | yes      |
 | maker_name | string | メーカー          |   Yes     |
 | brand_name | string | ブランド           |        |
 | name_cn | string | 商品中国語名           |       |
