@@ -172,8 +172,8 @@ POST
 | information_open_date| date |  メーカー情報解禁日| | 
 | expiration_days| int |  消費期限日数 ない場合は０を記入する|yes | 
 | expiration_days_after_open| int |  開封後消費期限日数| | 
-| capacity| string |  容量|yes | 
-| capacity_unit| string |  容量単位| | 
+| capacity| float |  内容量|yes | 
+| capacity_unit| string |  内容量単位|yes | 
 | unit_size| float |  単品_サイズ[cm]| | 
 | unit_gross_weight| float |  単品_総重量[g]| yes| 
 | unit_net_weight| float |  単品_正味重量[g]| | 
